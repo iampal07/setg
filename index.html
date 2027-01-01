@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>setG: plan your days with a panda</title>
+<meta name="description" content="A free planner for Android and Windows. Tasks, calendar, notes, reminders and expenses in one app, with Bixby on Samsung phones.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="./img/panda.png">
+<link rel="preload" href="./fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Dze5rSwt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DoImjY0J.css">
+</head>
+<body>
+<a class="skip" href="#get">Skip to the downloads</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header>
+  <a class="brand" href="#top"><img src="./img/panda.png" alt="" width="34" height="34">setG</a>
+  <nav aria-label="Page"><a href="#samsung">Samsung</a><a href="#windows">Windows</a><a class="pill" href="#get">Download</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" data-scene="hero">
+    <div class="pin">
+      <div class="hero-text">
+        <h1 data-letters>Plan your days with a panda.</h1>
+        <p>Tasks, calendar, notes, reminders and money in one free app.</p>
+        <div class="get" data-downloads></div>
+      </div>
+      <p class="line" data-line="0.4 0.64">Everything loose finds its place.</p>
+      <p class="line" data-line="0.68 0.9">Then it gets done.</p>
+    </div>
+  </section>
+
+  <section class="show" data-scene="show" aria-label="On your phone">
+    <div class="pin">
+      <div class="words">
+        <div class="word"><h2>See the whole day at once</h2><p>What is next, what is late and what is left.</p></div>
+        <div class="word"><h2>Just tell Panda</h2><p>Write or say it. Panda adds it, and asks before anything risky.</p></div>
+        <div class="word"><h2>Draw it with a finger</h2><p>Whiteboards and diagrams, also on your laptop.</p></div>
+        <div class="word"><h2>Know where the money went</h2><p>Type “250 lunch”. The sums do themselves.</p></div>
+      </div>
+      <div class="phone-space">
+        <div class="phone">
+          <div class="screen">
+            <img src="./img/phone-home.webp" width="640" height="1316" alt="The day at a glance in setG on a phone">
+            <img src="./img/phone-panda.webp" width="640" height="1316" loading="lazy" alt="Panda adding a dentist visit from one sentence">
+            <img src="./img/phone-boards.webp" width="640" height="1316" loading="lazy" alt="A diagram being drawn on a phone">
+            <img src="./img/phone-money.webp" width="640" height="1316" loading="lazy" alt="Expenses of a month with totals">
+          </div>
+          <div class="back"><img src="./img/panda.png" alt="" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="belt" aria-hidden="true">
+    <div data-belt="1"><span>Tasks Calendar Planner Habits Notes Reminders&nbsp;</span><span>Tasks Calendar Planner Habits Notes Reminders&nbsp;</span></div>
+    <div data-belt="-1" class="thin"><span>Expenses Projects Whiteboards Diagrams Focus&nbsp;</span><span>Expenses Projects Whiteboards Diagrams Focus&nbsp;</span></div>
+  </div>
+
+  <section class="samsung" id="samsung" data-scene="samsung">
+    <div class="pin">
+      <div class="talk">
+        <h2>Got a Samsung? Let Bixby do it.</h2>
+        <p>Turn it on once in setG. Then talk to Bixby as you always do.</p>
+        <div class="asks" role="group" aria-label="Things to say to Bixby">
+          <button type="button" aria-pressed="true" data-say="Hi Bixby, add gym to my calendar tomorrow at 6 pm" data-title="Gym" data-note="Tomorrow, 6:00 PM. It is in setG.">Add</button>
+          <button type="button" aria-pressed="false" data-say="Hi Bixby, move gym to 7 pm" data-title="Gym" data-note="Moved to 7:00 PM, in setG too.">Move</button>
+          <button type="button" aria-pressed="false" data-say="Hi Bixby, open Panda Plan" data-title="Your day, read aloud" data-note="Panda says what is left today.">Listen</button>
+          <button type="button" aria-pressed="false" data-say="Hi Bixby, open Ask Panda" data-title="Panda is listening" data-note="For everything else setG can do.">Ask</button>
+        </div>
+        <div class="chat" aria-live="polite">
+          <p class="said"></p>
+          <div class="answer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong></strong><span></span></div></div>
+        </div>
+        <ul>
+          <li>Plans from Samsung Calendar and setG stay in step.</li>
+          <li>Make a routine with your own words in Modes and Routines.</li>
+        </ul>
+        <small>Say “to my calendar” when you add something. It shows up when you next open setG. “Ask Panda” needs a free key from Groq. setG is not made by or linked to Samsung.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="laptop-part" id="windows" data-scene="laptop">
+    <div class="pin">
+      <div class="laptop-text">
+        <h2>More room on Windows</h2>
+        <p>Log in once and your plans are on both. The laptop adds your Gmail next to your day, and a shortcut to talk to Panda.</p>
+      </div>
+      <div class="laptop">
+        <div class="lid"><img src="./img/laptop.webp" width="1800" height="1125" loading="lazy" alt="The home screen of setG on a laptop"></div>
+        <div class="base"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="finish" id="get" data-scene="finish">
+    <h2 data-letters>Take the panda home.</h2>
+    <div class="get big" data-downloads></div>
+    <p class="quiet">Free, without ads. It also works offline and without an account.</p>
+  </section>
+
+  <section class="install" id="install">
+    <h2>Installing takes a minute</h2>
+    <p>setG is not in an app store, so your device asks once whether you trust it.</p>
+    <div class="ways">
+      <div><h3>Android</h3><ol>
+        <li>Open the finished download.</li>
+        <li>If asked, allow your browser to install apps. On a Samsung, Auto Blocker can stop this. Turn it off to install, then on again.</li>
+        <li>Tap Install.</li>
+      </ol></div>
+      <div><h3>Windows</h3><ol>
+        <li>Open the finished download.</li>
+        <li>At the blue warning, choose “More info”, then “Run anyway”.</li>
+        <li>Follow the steps. setG is then in the Start menu.</li>
+      </ol></div>
+    </div>
+  </section>
+</main>
+<footer><p>setG <span data-version></span>. To update, install the new version over the old one. Your plans stay.</p></footer>
+</body>
+</html>
